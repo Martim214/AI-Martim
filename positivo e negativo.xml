@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="PosNegZero"/>
+        <attribute name="authors" value="luismoreira"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-14 03:21:15 "/>
+        <attribute name="created" value="bHVpc21vcmVpcmE7SFBERVNLOzIwMjYtMTAtMTQ7IjAxOjA3OjQ4ICI7MjgzNA=="/>
+        <attribute name="edited" value="bHVpc21vcmVpcmE7SFBERVNLOzIwMjYtMTAtMTQ7IjAxOjEzOjU3ICI7MjsyOTQw"/>
+        <attribute name="edited" value="YWx1bm87REVTS1RPUC1EOFVDSkVROzIwMjYtMTAtMTQ7IjAzOjIxOjE1ICI7MzsyOTE5"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <comment text="Exerc&#237;cio:&#0;&#0;Fa&#231;a um algoritmo que leia um n&#250;mero e mostre se ele &#233; positivo, negativo ou zero."/>
+            <declare name="x" type="Integer" array="False" size=""/>
+            <output expression="&quot;Escreva um n&#250;mero inteiro&quot;" newline="True"/>
+            <input variable="x"/>
+            <if expression="x&gt;0">
+                <then>
+                    <output expression="&quot;O n&#250;mero &quot;&amp;x&amp;&quot; &#233; positivo.&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="x&lt;0">
+                        <then>
+                            <output expression="&quot;O n&#250;mero &quot;&amp;x&amp;&quot; &#233; negativo.&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <if expression="x=0">
+                                <then>
+                                    <output expression="&quot;O n&#250;mero &quot;&amp;x&amp;&quot; &#233; nulo.&quot;" newline="True"/>
+                                </then>
+                                <else/>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

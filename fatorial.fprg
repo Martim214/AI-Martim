@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="fatorial"/>
+        <attribute name="authors" value="aluno"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-14 02:57:03 "/>
+        <attribute name="created" value="YWx1bm87REVTS1RPUC1LVDUwNUpHOzIwMjYtMTAtMTQ7IjAyOjQ1OjAxICI7Mjc2Nw=="/>
+        <attribute name="edited" value="YWx1bm87REVTS1RPUC1LVDUwNUpHOzIwMjYtMTAtMTQ7IjAyOjU3OjAzICI7MTsyODgw"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, i, resultado" type="Integer" array="False" size=""/>
+            <assign variable="resultado" expression="1"/>
+            <output expression="&quot;insira um numero para calcular o fatorial&quot;" newline="True"/>
+            <input variable="n"/>
+            <for variable="i" start="1" end="n" direction="inc" step="1">
+                <assign variable="resultado" expression="resultado *i"/>
+            </for>
+            <output expression="n&amp;&quot;!=&quot;&amp;resultado" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

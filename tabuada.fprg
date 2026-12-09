@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="1111"/>
+        <attribute name="authors" value="aluno"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-14 03:23:10 "/>
+        <attribute name="created" value="YWx1bm87REVTS1RPUC1LVDUwNUpHOzIwMjYtMTAtMTQ7IjAzOjAxOjQ0ICI7Mjc2Nw=="/>
+        <attribute name="edited" value="YWx1bm87REVTS1RPUC1LVDUwNUpHOzIwMjYtMTAtMTQ7IjAzOjIzOjEwICI7MzsyODc0"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="numero, resultado, contador" type="Integer" array="False" size=""/>
+            <output expression="&quot;informe um numero para ser tabuada&quot;" newline="True"/>
+            <input variable="numero"/>
+            <for variable="contador" start="1" end="10" direction="inc" step="1">
+                <assign variable="resultado" expression="numero *contador"/>
+                <output expression="numero &amp; &quot; x &quot; &amp; contador &amp; &quot; = &quot; &amp; resultado" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

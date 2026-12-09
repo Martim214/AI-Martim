@@ -1,0 +1,65 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ComparacaoTresNumerosInteiros"/>
+        <attribute name="authors" value="Gemini"/>
+        <attribute name="about" value="Algoritmo para ler tres numeros inteiros e determinar o maior, o menor ou se sao todos iguais."/>
+        <attribute name="saved" value="2026-10-14 07:16:59 "/>
+        <attribute name="created" value="2026-10-14 03:40:00 PM"/>
+        <attribute name="edited" value="YWx1bm87REVTS1RPUC1EOFVDSkVROzIwMjYtMTAtMTQ7IjAzOjQ5OjU3ICI7MTtsdWlzbW9yZWlyYTtIUERFU0s7MjAyNi0xMC0xNDsiMDE6MDc6NDggIjtNYWlvck1lbm9yXzNOdW0uZnByZzs3ODI5"/>
+        <attribute name="edited" value="YWx1bm87REVTS1RPUC1EOFVDSkVROzIwMjYtMTAtMTQ7IjAzOjUwOjE4ICI7MTsyOTIy"/>
+        <attribute name="edited" value="dXRpbGl6YWRvcjtERVNLVE9QLVM4Vk42Szg7MjAyNi0xMC0xNDsiMDc6MTY6NTkgIjsxOzM0NzM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <comment text="Crie um algoritmo que leia tr&#234;s n&#250;meros, e imprima qual deles &#233; o maior, o menor ou se s&#227;o iguais."/>
+            <declare name="x1, x2, x3, maior, menor" type="Integer" array="False" size=""/>
+            <output expression="&quot;Escreva o primeiro n&#250;mero:&quot;" newline="True"/>
+            <input variable="x1"/>
+            <output expression="&quot;Escreva o segundo n&#250;mero:&quot;" newline="True"/>
+            <input variable="x2"/>
+            <output expression="&quot;Escreva o terceiro n&#250;mero:&quot;" newline="True"/>
+            <input variable="x3"/>
+            <if expression="x1 == x2 &amp;&amp; x2 == x3">
+                <then>
+                    <output expression="&quot;Os tr&#234;s n&#250;meros s&#227;o iguais: &quot; &amp; x1" newline="True"/>
+                </then>
+                <else>
+                    <if expression="x1 &gt;= x2 &amp;&amp; x1 &gt;= x3">
+                        <then>
+                            <assign variable="maior" expression="x1"/>
+                        </then>
+                        <else>
+                            <if expression="x2 &gt;= x1 &amp;&amp; x2 &gt;= x3">
+                                <then>
+                                    <assign variable="maior" expression="x2"/>
+                                </then>
+                                <else>
+                                    <assign variable="maior" expression="x3"/>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                    <if expression="x1 &lt;= x2 &amp;&amp; x1 &lt;= x3">
+                        <then>
+                            <assign variable="menor" expression="x1"/>
+                        </then>
+                        <else>
+                            <if expression="x2 &lt;= x1 &amp;&amp; x2 &lt;= x3">
+                                <then>
+                                    <assign variable="menor" expression="x2"/>
+                                </then>
+                                <else>
+                                    <assign variable="menor" expression="x3"/>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                    <output expression="&quot;O maior n&#250;mero &#233;: &quot; &amp; maior" newline="True"/>
+                    <output expression="&quot;O menor n&#250;mero &#233;: &quot; &amp; menor" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
